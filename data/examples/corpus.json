@@ -1,0 +1,20 @@
+[
+  {
+    "id": "library-borrowing",
+    "title": "Borrowing books",
+    "text": "Members of the fictional Aurora Library can borrow up to four books for 21 days. Loans can be renewed once if there are no reservations.",
+    "category": "borrowing"
+  },
+  {
+    "id": "library-card",
+    "title": "Carte de bibliothèque",
+    "text": "La bibliothèque fictive Aurora propose une carte gratuite. Les inscriptions se font à l’accueil du mardi au samedi.",
+    "category": "membership"
+  },
+  {
+    "id": "library-workshop",
+    "title": "Taller de lectura",
+    "text": "La biblioteca ficticia Aurora ofrece un taller de lectura los sábados a las 11:00. La inscripción se realiza en el mostrador.",
+    "category": "events"
+  }
+]
