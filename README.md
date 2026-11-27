@@ -25,7 +25,7 @@ BM25 rewards matches on distinctive terms, saturates repeated term counts, and n
 
 $$
 s_{\mathrm{BM25}}(q,d)=
-\sum_{t\in q} \operatorname{IDF}(t)
+\sum_{t\in q} \mathrm{IDF}(t)
 \frac{f(t,d)(k_1+1)}
 {f(t,d)+k_1(1-b+b\,|d|/\overline{|d|})}.
 $$
