@@ -1,0 +1,36 @@
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local corpus, generated passages, and vector indexes
+/data/
+chroma_db/
+.chroma/
+chroma.sqlite3*
+
+# Python environments, cache, and build output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+*.log
+
+# Archives and local editor files
+*.zip
+*.tar
+*.tar.gz
+*.7z
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
